@@ -70,6 +70,7 @@ The catalogue includes:
 ## 🚀 Live Demo
 
 Explore the live website:
+https://github.com/user-attachments/assets/65137539-c2c5-4b29-aae6-44c0a3647ccd
 
 **[Game Catalogue – Visit Website](https://zilo-991.github.io/game-catalogue/)**
 
@@ -84,10 +85,6 @@ To run the project locally:
    ```
 
 2. Navigate to the project directory:
-
-https://github.com/user-attachments/assets/65137539-c2c5-4b29-aae6-44c0a3647ccd
-
-
 
    ```bash
    cd game-catalogue
