@@ -70,7 +70,10 @@ The catalogue includes:
 ## 🚀 Live Demo
 
 Explore the live website:
-https://github.com/user-attachments/assets/65137539-c2c5-4b29-aae6-44c0a3647ccd
+
+
+https://github.com/user-attachments/assets/e235b01c-4917-4df2-810b-47c37aa2c1b3
+
 
 **[Game Catalogue – Visit Website](https://zilo-991.github.io/game-catalogue/)**
 
