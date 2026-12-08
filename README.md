@@ -1,3 +1,9 @@
+
+
+
+
+
+
 # 🎮 Game Catalogue – Video Games Lore Archive
 
 A web-based video game catalogue designed to bring together gaming universes, characters, storylines and lore in one centralised digital archive.
@@ -78,6 +84,10 @@ To run the project locally:
    ```
 
 2. Navigate to the project directory:
+
+https://github.com/user-attachments/assets/65137539-c2c5-4b29-aae6-44c0a3647ccd
+
+
 
    ```bash
    cd game-catalogue
